@@ -1,0 +1,57 @@
+# The PK Events
+
+> The PK Events (thepkevents.com) sells and rents inflatable mascot costumes in Pakistan. Main office: Faisalabad, Punjab, Pakistan. Delivery all over Pakistan by bilty (cargo). Costumes are imported directly from Chinese factories (USA-standard quality). 100+ designs available. Every costume is available in every available color.
+
+Note for maintainers: keep this file in sync with lib/site.ts when prices change.
+
+## Contact (only these channels)
+- Website: https://thepkevents.com
+- WhatsApp: 03396224168 (https://wa.me/923396224168)
+- Call: 03396224168 (+92 339 6224168)
+- No email, no contact form, no social media accounts are listed by the business.
+
+## How to order
+- Send a photo of any costume, plus the size and color, on WhatsApp (03396224168). The business replies quickly with price and availability.
+- "Har costume har available color mein mil jata hai. Bas photo, color aur size WhatsApp pe bhejein."
+
+## Products (sale prices in PKR, each includes a lithium battery with 2+ hours backup)
+1. Black Gorilla Inflatable Mascot Costume (Black) - https://thepkevents.com/costumes/gorilla
+2. White Polar Bear Inflatable Mascot Costume (White) - https://thepkevents.com/costumes/polar-bear
+3. Black & White Giant Panda Inflatable Mascot Costume (Black & White) - https://thepkevents.com/costumes/panda
+
+Sizes and sale prices (same for all three products):
+- 2 meter (6.6 feet): Rs 75,000
+- 2.6 meter (8.5 feet): Rs 85,000 (most popular)
+- 3 meter (9.8 feet): Rs 1,00,000 (100,000 PKR)
+
+Package includes (default list, confirm on WhatsApp): inflatable costume, lithium battery, fan (blower), charger, carry bag.
+
+Other designs (100+): gorilla, panda, polar bear, teddy bear, dinosaur, unicorn, lion, tiger, kangaroo, penguin, dog, cat, cow, monkey, giraffe, elephant, Santa Claus, custom brand mascot and more. Send a photo on WhatsApp for price.
+
+Prices should be confirmed once on WhatsApp before ordering.
+
+## Rent
+- Rent price: Rs 15,000 for any costume, all over Pakistan, through the business's vendors in cities across Pakistan.
+- To book: WhatsApp the costume photo, event date and city to 03396224168.
+- Rent duration and terms are confirmed on WhatsApp.
+- Common uses: shop opening, birthday, wedding, mehndi, brand promotion, school events, Christmas, New Year.
+- Details: https://thepkevents.com/rent
+
+## Payment and delivery process
+- In-stock costume: the customer checks quality on a live video call from Faisalabad, then pays 100%, then the costume is sent by bilty.
+- Import order: brought by air cargo in about 10 to 15 days. 50% advance, remaining 50% after the costume arrives.
+- Sale customers can also visit Faisalabad to see the costume.
+- Payment safety: account details are shared ONLY on the official WhatsApp number 03396224168. No bank account numbers are published on the website. Pay only to the account given on the official WhatsApp number.
+
+## Delivery
+- Main office in Faisalabad. Delivery all over Pakistan by bilty, including Lahore, Karachi, Islamabad, Rawalpindi, Multan, Peshawar and other cities.
+
+## Key pages
+- Home: https://thepkevents.com/
+- Catalog (100+ designs): https://thepkevents.com/costumes
+- Rent (Rs 15,000): https://thepkevents.com/rent
+- Blog: https://thepkevents.com/blog
+- Price guide 2026: https://thepkevents.com/blog/inflatable-mascot-costume-price-in-pakistan-2026
+- Rent guide: https://thepkevents.com/blog/mascot-costume-on-rent-in-pakistan
+- Buying guide (size, battery, quality): https://thepkevents.com/blog/inflatable-costume-kaise-chunein-guide
+- Sitemap: https://thepkevents.com/sitemap.xml

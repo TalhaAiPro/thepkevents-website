@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Base ---------- */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white font-sans text-[17px] leading-relaxed text-ink antialiased;
+  }
+  /* Keyboard focus hamesha saaf nazar aaye */
+  :focus-visible {
+    outline: 3px solid #f5a524;
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+/* ---------- Components ---------- */
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
+  }
+  /* Blog article typography (koi plugin nahi) */
+  .prose-pk h2 {
+    @apply mt-8 text-xl font-extrabold text-ink sm:text-2xl;
+  }
+  .prose-pk p {
+    @apply mt-4 text-ink-600;
+  }
+  .prose-pk ul {
+    @apply mt-4 list-disc space-y-2 pl-6 text-ink-600;
+  }
+  .prose-pk strong {
+    @apply text-ink;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Light animations only — aur jinhon ne motion kam rakha ho unke liye band */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
